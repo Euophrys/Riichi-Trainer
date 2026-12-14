@@ -2,6 +2,7 @@ import i18n from "i18next";
 import LanguageDetector from "i18next-browser-languagedetector";
 import { initReactI18next } from "react-i18next";
 import { en } from "./translations/en";
+import { es } from "./translations/es";
 import { ja } from "./translations/ja";
 import { fr } from "./translations/fr";
 import { pl } from "./translations/pl";
@@ -17,6 +18,7 @@ i18n
   .init({
     resources: {
       en: en,
+      es: es,
       ja: ja,
       fr: fr,
       pl: pl,
